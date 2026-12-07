@@ -1,33 +1,40 @@
-# 👋 Olá, eu sou Gabriel Lima
+<div align="center">
 
-Graduando em Ciência da Computação, focado em **desenvolvimento de software**.  
-Atualmente me aprofundando em **Java** e **POO**, praticando resolução de problemas e boas práticas de codificação.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0B1020,100:172554&text=Gabriel%20Lima&fontSize=52&fontColor=E6EDF3&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Backend%20Java&descSize=17&descColor=94A3B8&descAlignY=72&animation=fadeIn" />
 
----
+<br/>
 
-## 🚀 Tecnologias
+**Engenharia de Software · Desenvolvimento Backend**
 
-<p align="left">
-  <img alt="Java" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img alt="Git" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img alt="GitHub" height="30" src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png">
-  <img alt="HTML5" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img alt="CSS3" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</p>
+<br/>
 
+<a href="https://www.linkedin.com/in/gabriel-lima-25aaa2187"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" alt="LinkedIn"/></a><img src="https://placehold.co/8x1/000000/000000.png" width="8" height="1" alt=""/><a href="https://web.dio.me/users/gabriecosta04lima?tab=achievements&page=1"><img src="https://hermes.digitalinnovation.one/assets/diome/logo-minimized.png" width="32" alt="DIO"/></a>
+
+</div>
 
 ---
 
-## 💡 Foco de estudo
-- Lógica de programação  
-- Estruturas de dados  
-- Programação Orientada a Objetos (POO)  
-- Versionamento com Git  
+### Sobre
+
+Estudante de **Ciência da Computação**, direcionando minha formação para Engenharia de Software, com interesse em desenvolvimento Backend utilizando Java.
+
+Atualmente, dedico meus estudos à construção de uma base sólida em programação, aplicando conceitos em projetos práticos e buscando evoluir na qualidade e organização do código.
+
+### Tecnologias
+
+<img height="40" src="https://skillicons.dev/icons?i=java,postgres,git,github&theme=dark" alt="Java, PostgreSQL, Git e GitHub"/>
+
+### Em desenvolvimento
+
+- **Java:** POO, Collections e tratamento de exceções.
+- **Estruturas de Dados:** algoritmos e resolução de problemas.
+- **Banco de Dados:** SQL, PostgreSQL e modelagem de dados.
+- **Engenharia de Software:** testes automatizados, organização e boas práticas.
 
 ---
 
-## 🔗 Conecte-se comigo
+<div align="center">
 
-[![DIO](https://img.shields.io/badge/DIO-%23007ACC?style=for-the-badge&logoColor=white)](https://web.dio.me/users/gabriecosta04lima?tab=achievements&page=1)  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/l_.gabriell)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-lima-25aaa2187)
+<sub>Aprendizado contínuo. Código, prática e evolução.</sub>
 
----
+</div>
